@@ -122,7 +122,7 @@
         const rating = parseInt(document.getElementById('rating').value);
         const review = document.getElementById('review').value;
     
-        if (!name || !imageInput.files[0] || !rating || !review) 
+        if (!name || !imageInput.files[0] || !rating || rating < 1 || rating > 5 || !review)
         {
             alert('Please fill out all fields and upload an image.');
             return;
